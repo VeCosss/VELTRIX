@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+  "apps/browser/src-tauri",
+  "crates/veltrix-core",
+  "crates/veltrix-engine",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["VELTRIX Labs"]
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
