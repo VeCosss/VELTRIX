@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a0c" />
+    <title>VELTRIX Browser</title>
+    <style>
+      html,body{margin:0;width:100%;height:100%;background:#090a0c}
+      #boot-screen{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#090a0c;color:#e8e9ec;font-family:system-ui,sans-serif}
+      .boot-content{display:flex;flex-direction:column;align-items:center;gap:17px}
+      .boot-mark{width:58px;height:58px;display:grid;place-items:center;border:1px solid #858a94;border-radius:15px;color:#f1f2f4;font-size:19px;font-weight:800;letter-spacing:-2px;background:linear-gradient(145deg,#353941,#111216)}
+      .boot-name{font-size:12px;font-weight:800;letter-spacing:3px}
+      .boot-caption{color:#737984;font:9px monospace;letter-spacing:2px}
+      .boot-track{width:132px;height:2px;overflow:hidden;background:#24272d;border-radius:2px}
+      .boot-track span{display:block;width:38%;height:100%;background:#c5c9cf;animation:boot-progress 1.15s ease-in-out infinite}
+      @keyframes boot-progress{from{transform:translateX(-110%)}to{transform:translateX(370%)}}
+    </style>
+    <script type="module" crossorigin src="/assets/index-B5iL9Yrg.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CYWJcqB8.css">
+  </head>
+  <body>
+    <div id="boot-screen"><div class="boot-content"><div class="boot-mark">VX</div><div class="boot-name">VELTRIX</div><div class="boot-caption">ENGINEERED FOR INDEPENDENCE</div><div class="boot-track"><span></span></div></div></div>
+    <div id="root"></div>
+  </body>
+</html>
